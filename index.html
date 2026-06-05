@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noticias al día</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Noticias al día</a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#destacada">Destacada</a>
+        <a href="#ultimas">Últimas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="destacada">
+      <p class="kicker">Portada</p>
+      <article class="featured">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=600&fit=crop" alt="Persona leyendo noticias en una tablet" width="1200" height="600" />
+        <div class="featured-body">
+          <span class="tag">Tecnología</span>
+          <h1>La inteligencia artificial redefine cómo consumimos la información</h1>
+          <p class="meta">Por María López · 5 jun 2026 · 4 min de lectura</p>
+          <p>Los medios digitales experimentan un cambio acelerado: resúmenes automáticos, personalización y verificación en tiempo real marcan la nueva era del periodismo online.</p>
+          <a class="btn" href="#ultimas">Ver más noticias</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="news-section container" id="ultimas">
+      <div class="section-head">
+        <h2>Últimas noticias</h2>
+        <label class="filter">
+          <span class="sr-only">Filtrar por categoría</span>
+          <select id="category-filter">
+            <option value="all">Todas las categorías</option>
+            <option value="mundo">Mundo</option>
+            <option value="economia">Economía</option>
+            <option value="deportes">Deportes</option>
+            <option value="cultura">Cultura</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="news-grid" id="news-grid">
+        <article class="card" data-category="mundo">
+          <span class="tag">Mundo</span>
+          <h3>Cumbre climática acuerda nuevas metas para 2030</h3>
+          <p>Líderes de más de 80 países pactan reducir emisiones y ampliar fondos para energías renovables en regiones vulnerables.</p>
+          <time datetime="2026-06-05">5 jun 2026</time>
+        </article>
+
+        <article class="card" data-category="economia">
+          <span class="tag">Economía</span>
+          <h3>El empleo joven crece impulsado por sectores digitales</h3>
+          <p>Informes del último trimestre muestran un aumento del 12 % en puestos vinculados a datos, ciberseguridad y comercio electrónico.</p>
+          <time datetime="2026-06-04">4 jun 2026</time>
+        </article>
+
+        <article class="card" data-category="deportes">
+          <span class="tag">Deportes</span>
+          <h3>Selección nacional se prepara para la fase final</h3>
+          <p>El cuerpo técnico anuncia la lista de convocados tras una serie de amistosos con resultados positivos en defensa.</p>
+          <time datetime="2026-06-04">4 jun 2026</time>
+        </article>
+
+        <article class="card" data-category="cultura">
+          <span class="tag">Cultura</span>
+          <h3>Festival de cine independiente bate récord de asistencia</h3>
+          <p>Más de 50.000 espectadores disfrutaron de proyecciones al aire libre y mesas redondas con directores emergentes.</p>
+          <time datetime="2026-06-03">3 jun 2026</time>
+        </article>
+
+        <article class="card" data-category="mundo">
+          <span class="tag">Mundo</span>
+          <h3>Cooperación sanitaria refuerza vacunación en zonas rurales</h3>
+          <p>Una alianza internacional envía equipos móviles y suministros para cerrar brechas de cobertura en comunidades alejadas.</p>
+          <time datetime="2026-06-03">3 jun 2026</time>
+        </article>
+
+        <article class="card" data-category="economia">
+          <span class="tag">Economía</span>
+          <h3>Pequeñas empresas adoptan pagos digitales masivos</h3>
+          <p>Comercios locales reportan mayor rotación tras integrar billeteras móviles y códigos QR en tiendas de barrio.</p>
+          <time datetime="2026-06-02">2 jun 2026</time>
+        </article>
+      </div>
+
+      <p class="empty-state hidden" id="empty-state">No hay noticias en esta categoría.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="container footer-inner">
+      <p><strong>Noticias al día</strong> — Página de demostración</p>
+      <p>Contacto: <a href="mailto:redaccion@ejemplo.com">redaccion@ejemplo.com</a></p>
+      <p class="copy">© 2026 · Contenido de ejemplo con fines educativos</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
